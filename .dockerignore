@@ -1,0 +1,9 @@
+.git/
+target/
+.settings/
+.metadata/
+*.log
+.env
+**/db.properties
+.classpath
+.project
