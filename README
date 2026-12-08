@@ -1,0 +1,87 @@
+# 🛍️ FashionStore · Full-Stack Fashion E-Commerce Application
+
+[![Java](https://img.shields.io/badge/Java-17-orange)](https://www.oracle.com/java/)
+[![JSP](https://img.shields.io/badge/JSP-3.1-blue)](https://jakarta.ee/specifications/pages/)
+[![Servlet](https://img.shields.io/badge/Jakarta_Servlets-6.0-green)](https://jakarta.ee/specifications/servlet/)
+[![MySQL](https://img.shields.io/badge/Database-MySQL%20Compatible-blue)](https://www.mysql.com/)
+[![Maven](https://img.shields.io/badge/Build-Maven-red)](https://maven.apache.org/)
+[![Docker](https://img.shields.io/badge/Container-Docker-2496ED)](https://www.docker.com/)
+[![Render](https://img.shields.io/badge/Deployed-Render-46E3B7)](https://render.com/)
+
+A full-stack fashion e-commerce web application developed using **Java, Servlets, JSP, JDBC and MySQL**. FashionStore provides a seamless online shopping experience with product discovery, search and filtering, user authentication, shopping cart management, checkout, order management and wishlist functionality.
+
+🔗 **Live Application:** [Visit FashionStore](https://fashion-store-mzs2.onrender.com/)
+
+💻 **GitHub Repository:** [FashionStore Source Code](https://github.com/Yashaswini-Reddy-Yadiki/Fashion-Store)
+
+---
+
+## 🌟 Features & Capabilities
+
+### 01. Dynamic Product Discovery
+
+- Dynamic product listing retrieved from the database.
+- Browse products across different fashion categories.
+- Dedicated product details pages.
+- Product images, descriptions, colours and pricing.
+- Search products using keywords.
+
+### 02. Advanced Product Filtering
+
+- Filter products by category.
+- Filter by colour and size.
+- Set minimum and maximum price ranges.
+- Filter products based on stock availability.
+- Sort products by newest arrivals, price and product name.
+
+### 03. User Authentication & Profile Management
+
+- User registration with input validation.
+- Secure login and logout functionality.
+- Password hashing using BCrypt.
+- Session-based user authentication.
+- User profile management.
+- Protected application routes.
+
+### 04. Shopping Cart Management
+
+- Add products to the shopping cart.
+- Update product quantities.
+- Remove products from the cart.
+- Calculate cart subtotal dynamically.
+- Associate shopping carts with authenticated users.
+- Maintain cart item relationships using database foreign keys.
+
+### 05. Checkout & Order Management
+
+- Checkout with Cash on Delivery (COD).
+- Shipping information management.
+- Unique order number generation.
+- Order placement and confirmation.
+- Store individual order items.
+- View previous orders.
+- View detailed order information.
+- Maintain order status and shipping details.
+
+### 06. Wishlist Management
+
+- Add and remove products from the wishlist.
+- View saved wishlist items.
+- Maintain wishlist information for users.
+
+---
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming Language | Java 17 |
+| Backend | Java Servlets |
+| Presentation Layer | JSP |
+| Database Connectivity | JDBC |
+| Database | MySQL / TiDB Cloud |
+| Frontend | HTML5, CSS3, JavaScript |
+| Styling | Custom CSS |
+| Architecture | MVC Architecture |
+| Design Pattern | DAO Pattern |
+| Application Server | Apache Tomcat
